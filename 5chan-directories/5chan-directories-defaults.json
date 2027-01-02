@@ -2,7 +2,7 @@
   "title": "5chan Directory Defaults",
   "description": "Expected 5chan UX defaults by directory code. These defaults apply to the directory, not to individual candidate boards.",
   "createdAt": 1779262179,
-  "updatedAt": 1798904870,
+  "updatedAt": 1798906087,
   "directories": {
     "3": {
       "directoryCode": "3",
@@ -1799,7 +1799,7 @@
         "Post explicit material featuring consenting adults who have agreed to public distribution. All participants must be unidentifiable.",
         "No hidden cameras, leaks, coercion or stolen private material. Use /h/ for drawn content and /r/ for requests.",
         "No sexualization of minors or anyone who appears under 18, including in drawings, animation and fictional stories.",
-        "No illegal or nonconsensual material. Do not post or request intimate depictions of identifiable real people, including deepfakes.",
+        "No illegal or nonconsensual material. Do not post or request intimate images of real people shared without their consent, including sexual deepfakes.",
         "No doxxing. Do not post or request private personal information.",
         "No bots or AI posters. Every post must be written by a person: no automated posting, no AI-generated posts, and no summoning AI reply bots."
       ]
@@ -1825,7 +1825,7 @@
         "Post photography and videos of adult men, including portraits, modeling and physique photography.",
         "No candid shots taken without permission, private photos or attempts to identify the subject.",
         "No sexualization of minors or anyone who appears under 18, including in drawings, animation and fictional stories.",
-        "No illegal or nonconsensual material. Do not post or request intimate depictions of identifiable real people, including deepfakes.",
+        "No illegal or nonconsensual material. Do not post or request intimate images of real people shared without their consent, including sexual deepfakes.",
         "No doxxing. Do not post or request private personal information.",
         "No bots or AI posters. Every post must be written by a person: no automated posting, no AI-generated posts, and no summoning AI reply bots."
       ]
@@ -1851,7 +1851,7 @@
         "Post high-resolution artwork, scans and photography with detail worth viewing at full size.",
         "Use the best available source. No artificial upscales, padded borders or low-quality enlargements.",
         "No sexualization of minors or anyone who appears under 18, including in drawings, animation and fictional stories.",
-        "No illegal or nonconsensual material. Do not post or request intimate depictions of identifiable real people, including deepfakes.",
+        "No illegal or nonconsensual material. Do not post or request intimate images of real people shared without their consent, including sexual deepfakes.",
         "No doxxing. Do not post or request private personal information.",
         "No bots or AI posters. Every post must be written by a person: no automated posting, no AI-generated posts, and no summoning AI reply bots."
       ]
