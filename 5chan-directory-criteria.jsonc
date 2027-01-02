@@ -218,6 +218,10 @@
             "contestId": "5chan-dir-q-vote-1"
         },
         {
+            "name": "/qa/ - Question & Answer directory",
+            "contestId": "5chan-dir-qa-vote-1"
+        },
+        {
             "name": "/qst/ - Quests directory",
             "contestId": "5chan-dir-qst-vote-1"
         },

@@ -2,7 +2,7 @@
   "title": "5chan Directory Defaults",
   "description": "Expected 5chan UX defaults by directory code. These defaults apply to the directory, not to individual candidate boards.",
   "createdAt": 1779262179,
-  "updatedAt": 1798906249,
+  "updatedAt": 1798910136,
   "directories": {
     "3": {
       "directoryCode": "3",
@@ -912,6 +912,31 @@
         "Do not post private information, credentials, node secrets, exploit details, or other security-sensitive material.",
         "Ban appeals and moderation disputes belong on the relevant board unless they concern directory-wide policy.",
         "Board proposals should explain the intended audience, rules, and why the board helps 5chan grow.",
+        "No bots or AI posters. Every post must be written by a person: no automated posting, no AI-generated posts, and no summoning AI reply bots.",
+        "This board is to be considered \"work safe\". Note: Spoilered pornography or other \"not safe for work\" content is NOT allowed."
+      ]
+    },
+    "qa": {
+      "directoryCode": "qa",
+      "title": "/qa/ - Question & Answer",
+      "features": {
+        "pseudonymityMode": "per-reply",
+        "safeForWork": true,
+        "hasFlags": false,
+        "requirePostLink": false,
+        "requirePostLinkIsMedia": true,
+        "requireReplyLinkIsMedia": true,
+        "bumpLimit": 300,
+        "noSpoilers": false,
+        "noSpoilerReplies": false,
+        "noUpvotes": true,
+        "noDownvotes": true,
+        "postsPerPage": 15
+      },
+      "rules": [
+        "Ask questions, talk about imageboard culture and history, or start a casual discussion that doesn’t fit another board.",
+        "Use /q/ for 5chan feedback, bug reports, feature requests and board proposals.",
+        "No raids, calls to flood other boards, targeted harassment or sharing private information.",
         "No bots or AI posters. Every post must be written by a person: no automated posting, no AI-generated posts, and no summoning AI reply bots.",
         "This board is to be considered \"work safe\". Note: Spoilered pornography or other \"not safe for work\" content is NOT allowed."
       ]
